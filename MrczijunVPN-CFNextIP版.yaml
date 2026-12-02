@@ -1,0 +1,5049 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: Rule
+log-level: info
+external-controller: 127.0.0.1:9090
+geox-url:
+  geoip: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat
+  geosite: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat
+  mmdb: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country.mmdb
+proxies:
+- name: 新加坡-06.X
+  type: vless
+  server: 69.8.133.134
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: &id001
+  - http/1.1
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-07
+  type: vless
+  server: 35.75.115.66
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-06.X
+  type: vless
+  server: 13.113.39.190
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-09.T
+  type: vless
+  server: 217.116.174.94
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-10.T
+  type: vless
+  server: 4.194.113.191
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-01
+  type: vless
+  server: 172.64.229.26
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 优选IP-76
+  type: vless
+  server: 162.159.197.1
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-08.X
+  type: vless
+  server: 45.207.158.129
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-07.X
+  type: vless
+  server: 144.34.132.235
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-06
+  type: vless
+  server: 69.8.133.134
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-02.X
+  type: vless
+  server: 156.245.236.112
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-10
+  type: vless
+  server: 168.107.37.70
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-07
+  type: vless
+  server: 172.64.77.101
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-01
+  type: vless
+  server: 56.69.139.189
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 天诚优选1 | 中国三网🐲™️【免费共享】 | cloudflare.seeck.cn:443.T
+  type: vless
+  server: cloudflare.seeck.cn
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-04.T
+  type: vless
+  server: 96.126.179.246
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-04.T
+  type: vless
+  server: 166.0.199.127
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-04
+  type: vless
+  server: 199.168.139.28
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-05.X
+  type: vless
+  server: 103.118.42.112
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 天诚优选1 | 中国三网🐲™️【免费共享】 | cloudflare.seeck.cn:443
+  type: vless
+  server: cloudflare.seeck.cn
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-06
+  type: vless
+  server: 178.105.180.132
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 天诚优选1 | 中国移动🐲™️【免费共享】 | cmcc.cloudflare.seeck.cn:443
+  type: vless
+  server: cmcc.cloudflare.seeck.cn
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-04.X
+  type: vless
+  server: 96.126.179.246
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-05.X
+  type: vless
+  server: 172.64.229.238
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-06.T
+  type: vless
+  server: 151.242.188.151
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-05
+  type: vless
+  server: 172.64.229.238
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-10.T
+  type: vless
+  server: 151.242.188.203
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-07
+  type: vless
+  server: 144.34.132.235
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-07.T
+  type: vless
+  server: 35.75.115.66
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-09
+  type: vless
+  server: 168.107.12.227
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-05.T
+  type: vless
+  server: 162.4.172.168
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-02
+  type: vless
+  server: 156.245.236.112
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-04.X
+  type: vless
+  server: 172.64.151.146
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-07.X
+  type: vless
+  server: 35.75.115.66
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-04.X
+  type: vless
+  server: 172.64.229.65
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-07
+  type: vless
+  server: 144.24.77.181
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-01.T
+  type: vless
+  server: 144.34.229.217
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 天诚优选1 | 中国联通🐲™️【免费共享】 | cucc.cloudflare.seeck.cn:443
+  type: vless
+  server: cucc.cloudflare.seeck.cn
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-01.X
+  type: vless
+  server: 56.69.139.189
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-03
+  type: vless
+  server: 172.64.229.16
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-06.T
+  type: vless
+  server: 129.154.62.225
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-03.X
+  type: vless
+  server: 172.64.229.16
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-08.T
+  type: vless
+  server: 45.133.210.17
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-04.T
+  type: vless
+  server: 162.159.129.68
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-02.T
+  type: vless
+  server: 104.224.157.19
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-03.X
+  type: vless
+  server: 143.203.54.20
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-09.X
+  type: vless
+  server: 85.237.206.7
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-09
+  type: vless
+  server: 45.133.210.52
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-03.T
+  type: vless
+  server: 166.88.77.151
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-05
+  type: vless
+  server: 154.17.21.235
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-09.T
+  type: vless
+  server: 45.133.210.52
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-05
+  type: vless
+  server: 158.179.160.211
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-05.T
+  type: vless
+  server: 172.64.229.238
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-06
+  type: vless
+  server: 108.165.147.204
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-10
+  type: vless
+  server: 151.242.188.203
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-05.T
+  type: vless
+  server: 158.179.160.211
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 优选IP-76.X
+  type: vless
+  server: 162.159.197.1
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-09
+  type: vless
+  server: 23.246.154.122
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-08
+  type: vless
+  server: 45.133.210.17
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-08.X
+  type: vless
+  server: 95.169.3.234
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-10
+  type: vless
+  server: 67.230.189.180
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-02.T
+  type: vless
+  server: 168.107.8.118
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-08
+  type: vless
+  server: 142.248.139.188
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-05.X
+  type: vless
+  server: 172.66.137.6
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-02.X
+  type: vless
+  server: 172.64.150.233
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-05.X
+  type: vless
+  server: 154.36.145.47
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 天诚优选1 | 中国电信🐲™️【免费共享】 | ctcc.cloudflare.seeck.cn:443.X
+  type: vless
+  server: ctcc.cloudflare.seeck.cn
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-01.X
+  type: vless
+  server: 172.64.229.26
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-09.T
+  type: vless
+  server: 85.237.206.7
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-04.T
+  type: vless
+  server: 199.168.139.28
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 优选IP-01.T
+  type: vless
+  server: 162.159.198.1
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-08.X
+  type: vless
+  server: 45.133.210.17
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-09.X
+  type: vless
+  server: 172.64.229.160
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-08
+  type: vless
+  server: 45.207.158.129
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 天诚优选1 | 中国移动🐲™️【免费共享】 | cmcc.cloudflare.seeck.cn:443.X
+  type: vless
+  server: cmcc.cloudflare.seeck.cn
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-08.X
+  type: vless
+  server: 216.195.196.150
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-02
+  type: vless
+  server: 168.107.8.118
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-02.X
+  type: vless
+  server: 104.224.157.19
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-08.T
+  type: vless
+  server: 216.195.196.150
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 天诚优选1 | 中国电信🐲™️【免费共享】 | ctcc.cloudflare.seeck.cn:443
+  type: vless
+  server: ctcc.cloudflare.seeck.cn
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-04
+  type: vless
+  server: 172.64.151.146
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-08
+  type: vless
+  server: 95.169.3.234
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-06
+  type: vless
+  server: 129.154.62.225
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-09.X
+  type: vless
+  server: 168.107.12.227
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-09.X
+  type: vless
+  server: 108.165.100.17
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-05.T
+  type: vless
+  server: 154.36.145.47
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-09
+  type: vless
+  server: 85.237.206.7
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-04.T
+  type: vless
+  server: 172.64.151.146
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-01
+  type: vless
+  server: 1.162.107.41
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-07.X
+  type: vless
+  server: 172.64.77.101
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-04.X
+  type: vless
+  server: 199.168.139.28
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-08.X
+  type: vless
+  server: 140.245.65.225
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-09
+  type: vless
+  server: 172.64.229.160
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-06.X
+  type: vless
+  server: 178.105.180.132
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-07.X
+  type: vless
+  server: 104.18.33.87
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-05.X
+  type: vless
+  server: 162.4.172.168
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-02
+  type: vless
+  server: 172.67.75.13
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-05
+  type: vless
+  server: 172.66.137.6
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 优选IP-01.X
+  type: vless
+  server: 162.159.198.1
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-10.X
+  type: vless
+  server: 67.230.189.180
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-01.X
+  type: vless
+  server: 1.162.107.41
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-08.T
+  type: vless
+  server: 45.207.158.129
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-09
+  type: vless
+  server: 108.165.100.17
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-10.T
+  type: vless
+  server: 67.230.189.180
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-02.X
+  type: vless
+  server: 168.107.8.118
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-08.X
+  type: vless
+  server: 142.248.139.188
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-02
+  type: vless
+  server: 172.64.150.233
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-09.T
+  type: vless
+  server: 172.64.229.160
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-03
+  type: vless
+  server: 166.88.77.151
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-01.X
+  type: vless
+  server: 144.34.229.217
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-09.T
+  type: vless
+  server: 23.246.154.122
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-10
+  type: vless
+  server: 54.150.61.231
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-04.X
+  type: vless
+  server: 162.159.129.68
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-03.X
+  type: vless
+  server: 104.18.37.74
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-08.T
+  type: vless
+  server: 140.245.65.225
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 天诚优选1 | 中国电信🐲™️【免费共享】 | ctcc.cloudflare.seeck.cn:443.T
+  type: vless
+  server: ctcc.cloudflare.seeck.cn
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-01.T
+  type: vless
+  server: 172.64.229.26
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-06.X
+  type: vless
+  server: 108.165.147.204
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-05
+  type: vless
+  server: 103.118.42.112
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-07.T
+  type: vless
+  server: 144.34.132.235
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-09.T
+  type: vless
+  server: 108.165.100.17
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-07.T
+  type: vless
+  server: 104.18.33.87
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 天诚优选1 | 中国联通🐲™️【免费共享】 | cucc.cloudflare.seeck.cn:443.X
+  type: vless
+  server: cucc.cloudflare.seeck.cn
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-06.X
+  type: vless
+  server: 129.154.62.225
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-09.T
+  type: vless
+  server: 168.107.12.227
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-06.X
+  type: vless
+  server: 151.242.188.151
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-02.X
+  type: vless
+  server: 172.64.229.223
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-08.T
+  type: vless
+  server: 142.248.139.188
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-05
+  type: vless
+  server: 162.4.172.168
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-06
+  type: vless
+  server: 151.242.188.151
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-08.T
+  type: vless
+  server: 95.169.3.234
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-06.T
+  type: vless
+  server: 13.113.39.190
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-04
+  type: vless
+  server: 96.126.179.246
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-02
+  type: vless
+  server: 104.224.157.19
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-02.X
+  type: vless
+  server: 172.67.75.13
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-07.T
+  type: vless
+  server: 172.64.77.101
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-10.X
+  type: vless
+  server: 168.107.37.70
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-06.T
+  type: vless
+  server: 69.8.133.134
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-05.X
+  type: vless
+  server: 158.179.160.211
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-02.T
+  type: vless
+  server: 172.67.75.13
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-10.X
+  type: vless
+  server: 54.150.61.231
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-04
+  type: vless
+  server: 162.159.129.68
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-06.T
+  type: vless
+  server: 108.165.147.204
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-05.X
+  type: vless
+  server: 154.17.21.235
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-02.T
+  type: vless
+  server: 172.64.150.233
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-03.T
+  type: vless
+  server: 104.18.37.74
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-03.T
+  type: vless
+  server: 143.203.54.20
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-01.T
+  type: vless
+  server: 56.69.139.189
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-06.T
+  type: vless
+  server: 178.105.180.132
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-06
+  type: vless
+  server: 13.113.39.190
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 优选IP-01
+  type: vless
+  server: 162.159.198.1
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-03.X
+  type: vless
+  server: 166.88.77.151
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-10.T
+  type: vless
+  server: 168.107.37.70
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-05.T
+  type: vless
+  server: 154.17.21.235
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-08
+  type: vless
+  server: 216.195.196.150
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-10.X
+  type: vless
+  server: 4.194.113.191
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-06.T
+  type: vless
+  server: 104.245.13.247
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-04.T
+  type: vless
+  server: 172.64.229.65
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-09.X
+  type: vless
+  server: 45.133.210.52
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-04.X
+  type: vless
+  server: 166.0.199.127
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-06.X
+  type: vless
+  server: 104.245.13.247
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-03.T
+  type: vless
+  server: 172.64.229.16
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 优选IP-76.T
+  type: vless
+  server: 162.159.197.1
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-02.T
+  type: vless
+  server: 156.245.236.112
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-01.T
+  type: vless
+  server: 1.162.107.41
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-10
+  type: vless
+  server: 4.194.113.191
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-10.X
+  type: vless
+  server: 151.242.188.203
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 天诚优选1 | 中国移动🐲™️【免费共享】 | cmcc.cloudflare.seeck.cn:443.T
+  type: vless
+  server: cmcc.cloudflare.seeck.cn
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-07
+  type: vless
+  server: 104.18.33.87
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-02.T
+  type: vless
+  server: 172.64.229.223
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 天诚优选1 | 中国联通🐲™️【免费共享】 | cucc.cloudflare.seeck.cn:443.T
+  type: vless
+  server: cucc.cloudflare.seeck.cn
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-01
+  type: vless
+  server: 144.34.229.217
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-08
+  type: vless
+  server: 140.245.65.225
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-05
+  type: vless
+  server: 154.36.145.47
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-05.T
+  type: vless
+  server: 172.66.137.6
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-09
+  type: vless
+  server: 217.116.174.94
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-03
+  type: vless
+  server: 104.18.37.74
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-09.X
+  type: vless
+  server: 23.246.154.122
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 新加坡-09.X
+  type: vless
+  server: 217.116.174.94
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 天诚优选1 | 中国三网🐲™️【免费共享】 | cloudflare.seeck.cn:443.X
+  type: vless
+  server: cloudflare.seeck.cn
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-05.T
+  type: vless
+  server: 103.118.42.112
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-02
+  type: vless
+  server: 172.64.229.223
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-10.T
+  type: vless
+  server: 54.150.61.231
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-03
+  type: vless
+  server: 143.203.54.20
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-07.X
+  type: vless
+  server: 144.24.77.181
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-06
+  type: vless
+  server: 104.245.13.247
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 日本-04
+  type: vless
+  server: 172.64.229.65
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-04
+  type: vless
+  server: 166.0.199.127
+  port: 443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-03.X
+  type: vless
+  server: 61.224.75.82
+  port: 2087
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-01.X
+  type: vless
+  server: 82.139.194.116
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-04.X
+  type: vless
+  server: 158.180.95.26
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-01.X
+  type: vless
+  server: 140.245.71.154
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-03.T
+  type: vless
+  server: 179.253.232.252
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-01.T
+  type: vless
+  server: 140.245.71.154
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-08.T
+  type: vless
+  server: 216.195.213.84
+  port: 1891
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-07.X
+  type: vless
+  server: 45.43.61.71
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-10
+  type: vless
+  server: 5.75.200.172
+  port: 2087
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-01.T
+  type: vless
+  server: 82.139.194.116
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-01.T
+  type: vless
+  server: 216.236.51.55
+  port: 1891
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-07
+  type: vless
+  server: 45.43.61.71
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-03.T
+  type: vless
+  server: 152.69.227.76
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-10.T
+  type: vless
+  server: 5.75.200.172
+  port: 2087
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-01
+  type: vless
+  server: 216.236.51.55
+  port: 1891
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-04.T
+  type: vless
+  server: 158.180.95.26
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-03
+  type: vless
+  server: 179.253.232.252
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-08.X
+  type: vless
+  server: 216.195.213.84
+  port: 1891
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-08
+  type: vless
+  server: 216.195.213.84
+  port: 1891
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-07.T
+  type: vless
+  server: 45.43.61.71
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-02.T
+  type: vless
+  server: 216.236.51.144
+  port: 1891
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-04
+  type: vless
+  server: 158.180.95.26
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-02
+  type: vless
+  server: 216.236.51.144
+  port: 1891
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-01.X
+  type: vless
+  server: 216.236.51.55
+  port: 1891
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-03.X
+  type: vless
+  server: 152.69.227.76
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 美国-03.X
+  type: vless
+  server: 179.253.232.252
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-07
+  type: vless
+  server: 216.236.51.137
+  port: 1891
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-02.X
+  type: vless
+  server: 216.236.51.144
+  port: 1891
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-10.X
+  type: vless
+  server: 216.195.213.238
+  port: 1891
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-03
+  type: vless
+  server: 61.224.75.82
+  port: 2087
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-07.T
+  type: vless
+  server: 216.236.51.137
+  port: 1891
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-07.X
+  type: vless
+  server: 216.236.51.137
+  port: 1891
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-03
+  type: vless
+  server: 152.69.227.76
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 台湾-03.T
+  type: vless
+  server: 61.224.75.82
+  port: 2087
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-01
+  type: vless
+  server: 82.139.194.116
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 韩国-01
+  type: vless
+  server: 140.245.71.154
+  port: 8443
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-10
+  type: vless
+  server: 216.195.213.238
+  port: 1891
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 德国-10.X
+  type: vless
+  server: 5.75.200.172
+  port: 2087
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 香港-10.T
+  type: vless
+  server: 216.195.213.238
+  port: 1891
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  network: ws
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  alpn: *id001
+  client-fingerprint: random
+  servername: vpn.mrczijun.top
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 荷兰-01
+  server: 138.2.163.29
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 荷兰-02
+  server: 141.144.204.27
+  port: 8443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 荷兰-03
+  server: 144.21.32.193
+  port: 2087
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 荷兰-04
+  server: 152.70.52.215
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 法国-01
+  server: 144.21.51.1
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 法国-02
+  server: 141.144.200.129
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 法国-03
+  server: 141.145.199.188
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 法国-04
+  server: 150.230.117.32
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 法国-05
+  server: 141.145.206.16
+  port: 8443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 荷兰-05
+  server: 152.70.62.105
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 荷兰-06
+  server: 144.21.52.36
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 荷兰-07
+  server: 84.235.169.51
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 荷兰-08
+  server: 144.24.187.191
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 荷兰-09
+  server: 158.101.206.70
+  port: 8443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 荷兰-10
+  server: 193.123.38.178
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 英国-01
+  server: 140.238.69.242
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 英国-02
+  server: 132.145.54.84
+  port: 2053
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 英国-03
+  server: 132.145.54.84
+  port: 8443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 加拿大-01
+  server: 168.138.70.29
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 加拿大-02
+  server: 129.153.51.128
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 加拿大-03
+  server: 192.18.149.159
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 加拿大-04
+  server: 204.216.105.106
+  port: 8443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 加拿大-05
+  server: 192.18.145.19
+  port: 2096
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 以色列-01
+  server: 158.178.129.114
+  port: 2053
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 以色列-02
+  server: 158.178.129.114
+  port: 8443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 阿联酋-01
+  server: 139.185.34.245
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+- name: 澳大利亚-01
+  server: 168.138.15.75
+  port: 443
+  type: vless
+  uuid: 3d366bba-f364-4b11-8d9a-f5196390bd72
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: vpn.mrczijun.top
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: vpn.mrczijun.top
+proxy-groups:
+- name: 一键连接
+  type: select
+  proxies:
+  - 自动选择
+  - 故障转移
+  - 新加坡节点
+  - 日本节点
+  - 台湾节点
+  - 其它节点
+  - 美国节点
+  - 韩国节点
+  - 德国节点
+  - 香港节点
+  - 荷兰节点
+  - 法国节点
+  - 英国节点
+  - 加拿大节点
+  - 以色列节点
+  - 阿联酋节点
+  - 澳大利亚节点
+  - 全部节点
+  - 直接连接
+- name: 自动选择
+  type: url-test
+  include-all: true
+  url: https://www.gstatic.com/generate_204
+  interval: 1200
+  timeout: 8000
+  expected-status: '204'
+  lazy: true
+  hidden: true
+  empty-fallback: REJECT
+- name: 故障转移
+  type: fallback
+  proxies:
+  - 新加坡节点
+  - 日本节点
+  - 台湾节点
+  - 其它节点
+  - 美国节点
+  - 韩国节点
+  - 德国节点
+  - 香港节点
+  - 荷兰节点
+  - 法国节点
+  - 英国节点
+  - 加拿大节点
+  - 以色列节点
+  - 阿联酋节点
+  - 澳大利亚节点
+  - 全部节点
+  url: https://www.gstatic.com/generate_204
+  interval: 1200
+  timeout: 8000
+  expected-status: '204'
+  lazy: true
+  empty-fallback: REJECT
+- name: 新加坡节点
+  type: select
+  proxies:
+  - 新加坡自动
+  - 新加坡-06.X
+  - 新加坡-09.T
+  - 新加坡-10.T
+  - 新加坡-06
+  - 新加坡-01
+  - 新加坡-05.T
+  - 新加坡-04.X
+  - 新加坡-01.X
+  - 新加坡-02.X
+  - 新加坡-08.X
+  - 新加坡-08.T
+  - 新加坡-04
+  - 新加坡-04.T
+  - 新加坡-07.X
+  - 新加坡-05.X
+  - 新加坡-02
+  - 新加坡-03.X
+  - 新加坡-07.T
+  - 新加坡-05
+  - 新加坡-06.T
+  - 新加坡-02.T
+  - 新加坡-03.T
+  - 新加坡-01.T
+  - 新加坡-08
+  - 新加坡-10.X
+  - 新加坡-10
+  - 新加坡-07
+  - 新加坡-09
+  - 新加坡-03
+  - 新加坡-09.X
+- name: 新加坡自动
+  type: url-test
+  proxies:
+  - 新加坡-06.X
+  - 新加坡-09.T
+  - 新加坡-10.T
+  - 新加坡-06
+  - 新加坡-01
+  - 新加坡-05.T
+  - 新加坡-04.X
+  - 新加坡-01.X
+  - 新加坡-02.X
+  - 新加坡-08.X
+  - 新加坡-08.T
+  - 新加坡-04
+  - 新加坡-04.T
+  - 新加坡-07.X
+  - 新加坡-05.X
+  - 新加坡-02
+  - 新加坡-03.X
+  - 新加坡-07.T
+  - 新加坡-05
+  - 新加坡-06.T
+  - 新加坡-02.T
+  - 新加坡-03.T
+  - 新加坡-01.T
+  - 新加坡-08
+  - 新加坡-10.X
+  - 新加坡-10
+  - 新加坡-07
+  - 新加坡-09
+  - 新加坡-03
+  - 新加坡-09.X
+  url: https://www.gstatic.com/generate_204
+  interval: 0
+  lazy: true
+  empty-fallback: REJECT
+  hidden: true
+- name: 日本节点
+  type: select
+  proxies:
+  - 日本自动
+  - 日本-07
+  - 日本-06.X
+  - 日本-01
+  - 日本-05.X
+  - 日本-05
+  - 日本-07.T
+  - 日本-07.X
+  - 日本-04.X
+  - 日本-03
+  - 日本-03.X
+  - 日本-05.T
+  - 日本-08
+  - 日本-01.X
+  - 日本-09.X
+  - 日本-09
+  - 日本-08.X
+  - 日本-09.T
+  - 日本-10
+  - 日本-01.T
+  - 日本-02.X
+  - 日本-08.T
+  - 日本-06.T
+  - 日本-10.X
+  - 日本-06
+  - 日本-04.T
+  - 日本-03.T
+  - 日本-02.T
+  - 日本-02
+  - 日本-10.T
+  - 日本-04
+- name: 日本自动
+  type: url-test
+  proxies:
+  - 日本-07
+  - 日本-06.X
+  - 日本-01
+  - 日本-05.X
+  - 日本-05
+  - 日本-07.T
+  - 日本-07.X
+  - 日本-04.X
+  - 日本-03
+  - 日本-03.X
+  - 日本-05.T
+  - 日本-08
+  - 日本-01.X
+  - 日本-09.X
+  - 日本-09
+  - 日本-08.X
+  - 日本-09.T
+  - 日本-10
+  - 日本-01.T
+  - 日本-02.X
+  - 日本-08.T
+  - 日本-06.T
+  - 日本-10.X
+  - 日本-06
+  - 日本-04.T
+  - 日本-03.T
+  - 日本-02.T
+  - 日本-02
+  - 日本-10.T
+  - 日本-04
+  url: https://www.gstatic.com/generate_204
+  interval: 0
+  lazy: true
+  empty-fallback: REJECT
+  hidden: true
+- name: 台湾节点
+  type: select
+  proxies:
+  - 台湾自动
+  - 台湾-03.X
+  - 台湾-08.X
+  - 台湾-02.X
+  - 台湾-04.T
+  - 台湾-05.X
+  - 台湾-06.T
+  - 台湾-10.T
+  - 台湾-02
+  - 台湾-09.X
+  - 台湾-07.X
+  - 台湾-10
+  - 台湾-07
+  - 台湾-09.T
+  - 台湾-08
+  - 台湾-07.T
+  - 台湾-09
+  - 台湾-01
+  - 台湾-01.X
+  - 台湾-08.T
+  - 台湾-05
+  - 台湾-06.X
+  - 台湾-06
+  - 台湾-03
+  - 台湾-04.X
+  - 台湾-02.T
+  - 台湾-01.T
+  - 台湾-10.X
+  - 台湾-03.T
+  - 台湾-05.T
+  - 台湾-04
+- name: 台湾自动
+  type: url-test
+  proxies:
+  - 台湾-03.X
+  - 台湾-08.X
+  - 台湾-02.X
+  - 台湾-04.T
+  - 台湾-05.X
+  - 台湾-06.T
+  - 台湾-10.T
+  - 台湾-02
+  - 台湾-09.X
+  - 台湾-07.X
+  - 台湾-10
+  - 台湾-07
+  - 台湾-09.T
+  - 台湾-08
+  - 台湾-07.T
+  - 台湾-09
+  - 台湾-01
+  - 台湾-01.X
+  - 台湾-08.T
+  - 台湾-05
+  - 台湾-06.X
+  - 台湾-06
+  - 台湾-03
+  - 台湾-04.X
+  - 台湾-02.T
+  - 台湾-01.T
+  - 台湾-10.X
+  - 台湾-03.T
+  - 台湾-05.T
+  - 台湾-04
+  url: https://www.gstatic.com/generate_204
+  interval: 0
+  lazy: true
+  empty-fallback: REJECT
+  hidden: true
+- name: 其它节点
+  type: select
+  proxies:
+  - 其它自动
+  - 优选IP-76
+  - 天诚优选1 | 中国三网🐲™️【免费共享】 | cloudflare.seeck.cn:443.T
+  - 天诚优选1 | 中国三网🐲™️【免费共享】 | cloudflare.seeck.cn:443
+  - 天诚优选1 | 中国移动🐲™️【免费共享】 | cmcc.cloudflare.seeck.cn:443
+  - 天诚优选1 | 中国联通🐲™️【免费共享】 | cucc.cloudflare.seeck.cn:443
+  - 优选IP-76.X
+  - 天诚优选1 | 中国电信🐲™️【免费共享】 | ctcc.cloudflare.seeck.cn:443.X
+  - 优选IP-01.T
+  - 天诚优选1 | 中国移动🐲™️【免费共享】 | cmcc.cloudflare.seeck.cn:443.X
+  - 天诚优选1 | 中国电信🐲™️【免费共享】 | ctcc.cloudflare.seeck.cn:443
+  - 优选IP-01.X
+  - 天诚优选1 | 中国电信🐲™️【免费共享】 | ctcc.cloudflare.seeck.cn:443.T
+  - 天诚优选1 | 中国联通🐲™️【免费共享】 | cucc.cloudflare.seeck.cn:443.X
+  - 优选IP-01
+  - 优选IP-76.T
+  - 天诚优选1 | 中国移动🐲™️【免费共享】 | cmcc.cloudflare.seeck.cn:443.T
+  - 天诚优选1 | 中国联通🐲™️【免费共享】 | cucc.cloudflare.seeck.cn:443.T
+  - 天诚优选1 | 中国三网🐲™️【免费共享】 | cloudflare.seeck.cn:443.X
+- name: 其它自动
+  type: url-test
+  proxies:
+  - 优选IP-76
+  - 天诚优选1 | 中国三网🐲™️【免费共享】 | cloudflare.seeck.cn:443.T
+  - 天诚优选1 | 中国三网🐲™️【免费共享】 | cloudflare.seeck.cn:443
+  - 天诚优选1 | 中国移动🐲™️【免费共享】 | cmcc.cloudflare.seeck.cn:443
+  - 天诚优选1 | 中国联通🐲™️【免费共享】 | cucc.cloudflare.seeck.cn:443
+  - 优选IP-76.X
+  - 天诚优选1 | 中国电信🐲™️【免费共享】 | ctcc.cloudflare.seeck.cn:443.X
+  - 优选IP-01.T
+  - 天诚优选1 | 中国移动🐲™️【免费共享】 | cmcc.cloudflare.seeck.cn:443.X
+  - 天诚优选1 | 中国电信🐲™️【免费共享】 | ctcc.cloudflare.seeck.cn:443
+  - 优选IP-01.X
+  - 天诚优选1 | 中国电信🐲™️【免费共享】 | ctcc.cloudflare.seeck.cn:443.T
+  - 天诚优选1 | 中国联通🐲™️【免费共享】 | cucc.cloudflare.seeck.cn:443.X
+  - 优选IP-01
+  - 优选IP-76.T
+  - 天诚优选1 | 中国移动🐲™️【免费共享】 | cmcc.cloudflare.seeck.cn:443.T
+  - 天诚优选1 | 中国联通🐲™️【免费共享】 | cucc.cloudflare.seeck.cn:443.T
+  - 天诚优选1 | 中国三网🐲™️【免费共享】 | cloudflare.seeck.cn:443.X
+  url: https://www.gstatic.com/generate_204
+  interval: 0
+  lazy: true
+  empty-fallback: REJECT
+  hidden: true
+- name: 美国节点
+  type: select
+  proxies:
+  - 美国自动
+  - 美国-07.X
+  - 美国-04
+  - 美国-07
+  - 美国-03.T
+  - 美国-01.T
+  - 美国-02.T
+  - 美国-05
+  - 美国-09
+  - 美国-08.X
+  - 美国-10
+  - 美国-04.T
+  - 美国-02.X
+  - 美国-08
+  - 美国-03
+  - 美国-04.X
+  - 美国-10.X
+  - 美国-10.T
+  - 美国-01.X
+  - 美国-09.T
+  - 美国-03.X
+  - 美国-07.T
+  - 美国-08.T
+  - 美国-02
+  - 美国-05.X
+  - 美国-05.T
+  - 美国-06.T
+  - 美国-06.X
+  - 美国-01
+  - 美国-09.X
+  - 美国-06
+- name: 美国自动
+  type: url-test
+  proxies:
+  - 美国-07.X
+  - 美国-04
+  - 美国-07
+  - 美国-03.T
+  - 美国-01.T
+  - 美国-02.T
+  - 美国-05
+  - 美国-09
+  - 美国-08.X
+  - 美国-10
+  - 美国-04.T
+  - 美国-02.X
+  - 美国-08
+  - 美国-03
+  - 美国-04.X
+  - 美国-10.X
+  - 美国-10.T
+  - 美国-01.X
+  - 美国-09.T
+  - 美国-03.X
+  - 美国-07.T
+  - 美国-08.T
+  - 美国-02
+  - 美国-05.X
+  - 美国-05.T
+  - 美国-06.T
+  - 美国-06.X
+  - 美国-01
+  - 美国-09.X
+  - 美国-06
+  url: https://www.gstatic.com/generate_204
+  interval: 0
+  lazy: true
+  empty-fallback: REJECT
+  hidden: true
+- name: 韩国节点
+  type: select
+  proxies:
+  - 韩国自动
+  - 韩国-10
+  - 韩国-04.X
+  - 韩国-09
+  - 韩国-01.X
+  - 韩国-07
+  - 韩国-06.T
+  - 韩国-01.T
+  - 韩国-05
+  - 韩国-05.T
+  - 韩国-03.T
+  - 韩国-02.T
+  - 韩国-04.T
+  - 韩国-02
+  - 韩国-06
+  - 韩国-09.X
+  - 韩国-08.X
+  - 韩国-02.X
+  - 韩国-04
+  - 韩国-08.T
+  - 韩国-03.X
+  - 韩国-06.X
+  - 韩国-09.T
+  - 韩国-10.X
+  - 韩国-05.X
+  - 韩国-10.T
+  - 韩国-08
+  - 韩国-03
+  - 韩国-01
+  - 韩国-07.X
+- name: 韩国自动
+  type: url-test
+  proxies:
+  - 韩国-10
+  - 韩国-04.X
+  - 韩国-09
+  - 韩国-01.X
+  - 韩国-07
+  - 韩国-06.T
+  - 韩国-01.T
+  - 韩国-05
+  - 韩国-05.T
+  - 韩国-03.T
+  - 韩国-02.T
+  - 韩国-04.T
+  - 韩国-02
+  - 韩国-06
+  - 韩国-09.X
+  - 韩国-08.X
+  - 韩国-02.X
+  - 韩国-04
+  - 韩国-08.T
+  - 韩国-03.X
+  - 韩国-06.X
+  - 韩国-09.T
+  - 韩国-10.X
+  - 韩国-05.X
+  - 韩国-10.T
+  - 韩国-08
+  - 韩国-03
+  - 韩国-01
+  - 韩国-07.X
+  url: https://www.gstatic.com/generate_204
+  interval: 0
+  lazy: true
+  empty-fallback: REJECT
+  hidden: true
+- name: 德国节点
+  type: select
+  proxies:
+  - 德国自动
+  - 德国-07
+  - 德国-06
+  - 德国-01.X
+  - 德国-08.T
+  - 德国-04.T
+  - 德国-03.X
+  - 德国-09
+  - 德国-09.T
+  - 德国-10
+  - 德国-01.T
+  - 德国-08
+  - 德国-10.T
+  - 德国-05.X
+  - 德国-08.X
+  - 德国-07.X
+  - 德国-06.X
+  - 德国-02
+  - 德国-05
+  - 德国-04.X
+  - 德国-02.X
+  - 德国-07.T
+  - 德国-02.T
+  - 德国-04
+  - 德国-03.T
+  - 德国-06.T
+  - 德国-09.X
+  - 德国-05.T
+  - 德国-01
+  - 德国-03
+  - 德国-10.X
+- name: 德国自动
+  type: url-test
+  proxies:
+  - 德国-07
+  - 德国-06
+  - 德国-01.X
+  - 德国-08.T
+  - 德国-04.T
+  - 德国-03.X
+  - 德国-09
+  - 德国-09.T
+  - 德国-10
+  - 德国-01.T
+  - 德国-08
+  - 德国-10.T
+  - 德国-05.X
+  - 德国-08.X
+  - 德国-07.X
+  - 德国-06.X
+  - 德国-02
+  - 德国-05
+  - 德国-04.X
+  - 德国-02.X
+  - 德国-07.T
+  - 德国-02.T
+  - 德国-04
+  - 德国-03.T
+  - 德国-06.T
+  - 德国-09.X
+  - 德国-05.T
+  - 德国-01
+  - 德国-03
+  - 德国-10.X
+  url: https://www.gstatic.com/generate_204
+  interval: 0
+  lazy: true
+  empty-fallback: REJECT
+  hidden: true
+- name: 香港节点
+  type: select
+  proxies:
+  - 香港自动
+  - 香港-04.T
+  - 香港-04.X
+  - 香港-08.T
+  - 香港-03.T
+  - 香港-06
+  - 香港-01.T
+  - 香港-05.X
+  - 香港-01
+  - 香港-08.X
+  - 香港-08
+  - 香港-09.X
+  - 香港-05.T
+  - 香港-09
+  - 香港-02.T
+  - 香港-02
+  - 香港-03
+  - 香港-01.X
+  - 香港-06.X
+  - 香港-09.T
+  - 香港-04
+  - 香港-07
+  - 香港-06.T
+  - 香港-02.X
+  - 香港-03.X
+  - 香港-10.X
+  - 香港-07.T
+  - 香港-07.X
+  - 香港-05
+  - 香港-10
+  - 香港-10.T
+- name: 香港自动
+  type: url-test
+  proxies:
+  - 香港-04.T
+  - 香港-04.X
+  - 香港-08.T
+  - 香港-03.T
+  - 香港-06
+  - 香港-01.T
+  - 香港-05.X
+  - 香港-01
+  - 香港-08.X
+  - 香港-08
+  - 香港-09.X
+  - 香港-05.T
+  - 香港-09
+  - 香港-02.T
+  - 香港-02
+  - 香港-03
+  - 香港-01.X
+  - 香港-06.X
+  - 香港-09.T
+  - 香港-04
+  - 香港-07
+  - 香港-06.T
+  - 香港-02.X
+  - 香港-03.X
+  - 香港-10.X
+  - 香港-07.T
+  - 香港-07.X
+  - 香港-05
+  - 香港-10
+  - 香港-10.T
+  url: https://www.gstatic.com/generate_204
+  interval: 0
+  lazy: true
+  empty-fallback: REJECT
+  hidden: true
+- name: 全部节点
+  type: select
+  include-all: true
+  proxies:
+  - 自动选择
+- name: 直接连接
+  type: select
+  proxies:
+  - DIRECT
+- name: 荷兰节点
+  type: select
+  proxies:
+  - 荷兰自动
+  - 荷兰-01
+  - 荷兰-02
+  - 荷兰-03
+  - 荷兰-04
+  - 荷兰-05
+  - 荷兰-06
+  - 荷兰-07
+  - 荷兰-08
+  - 荷兰-09
+  - 荷兰-10
+- name: 荷兰自动
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 0
+  lazy: true
+  empty-fallback: REJECT
+  hidden: true
+  proxies:
+  - 荷兰-01
+  - 荷兰-02
+  - 荷兰-03
+  - 荷兰-04
+  - 荷兰-05
+  - 荷兰-06
+  - 荷兰-07
+  - 荷兰-08
+  - 荷兰-09
+  - 荷兰-10
+- name: 法国节点
+  type: select
+  proxies:
+  - 法国自动
+  - 法国-01
+  - 法国-02
+  - 法国-03
+  - 法国-04
+  - 法国-05
+- name: 法国自动
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 0
+  lazy: true
+  empty-fallback: REJECT
+  hidden: true
+  proxies:
+  - 法国-01
+  - 法国-02
+  - 法国-03
+  - 法国-04
+  - 法国-05
+- name: 英国节点
+  type: select
+  proxies:
+  - 英国自动
+  - 英国-01
+  - 英国-02
+  - 英国-03
+- name: 英国自动
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 0
+  lazy: true
+  empty-fallback: REJECT
+  hidden: true
+  proxies:
+  - 英国-01
+  - 英国-02
+  - 英国-03
+- name: 加拿大节点
+  type: select
+  proxies:
+  - 加拿大自动
+  - 加拿大-01
+  - 加拿大-02
+  - 加拿大-03
+  - 加拿大-04
+  - 加拿大-05
+- name: 加拿大自动
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 0
+  lazy: true
+  empty-fallback: REJECT
+  hidden: true
+  proxies:
+  - 加拿大-01
+  - 加拿大-02
+  - 加拿大-03
+  - 加拿大-04
+  - 加拿大-05
+- name: 以色列节点
+  type: select
+  proxies:
+  - 以色列自动
+  - 以色列-01
+  - 以色列-02
+- name: 以色列自动
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 0
+  lazy: true
+  empty-fallback: REJECT
+  hidden: true
+  proxies:
+  - 以色列-01
+  - 以色列-02
+- name: 阿联酋节点
+  type: select
+  proxies:
+  - 阿联酋自动
+  - 阿联酋-01
+- name: 阿联酋自动
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 0
+  lazy: true
+  empty-fallback: REJECT
+  hidden: true
+  proxies:
+  - 阿联酋-01
+- name: 澳大利亚节点
+  type: select
+  proxies:
+  - 澳大利亚自动
+  - 澳大利亚-01
+- name: 澳大利亚自动
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 0
+  lazy: true
+  empty-fallback: REJECT
+  hidden: true
+  proxies:
+  - 澳大利亚-01
+rule-providers:
+  Tracking:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/Tracking.mrs
+  Advertising:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/Advertising.mrs
+  AWAvenueAds:
+    type: http
+    behavior: domain
+    format: yaml
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/AWAvenueAds.yaml
+  Direct:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/Direct.mrs
+  Private:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/Private.mrs
+  Download:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/Download.mrs
+  AppleCN:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/AppleCN.mrs
+  China:
+    type: http
+    behavior: classical
+    interval: 86400
+    format: yaml
+    proxy: DIRECT
+    url: https://next.ffoo.top/crules/f54be9a400e4/China.yaml
+  AI:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/AI.mrs
+  Telegram:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/Telegram.mrs
+  Twitter:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/Twitter.mrs
+  SocialMedia:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/SocialMedia.mrs
+  Netflix:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/Netflix.mrs
+  YouTube:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/YouTube.mrs
+  Google:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/Google.mrs
+  Microsoft:
+    type: http
+    behavior: classical
+    interval: 86400
+    format: yaml
+    proxy: DIRECT
+    url: https://next.ffoo.top/crules/f54be9a400e4/Microsoft.yaml
+  Proxy:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/Proxy.mrs
+  Spotify:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/Spotify.mrs
+  TikTok:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/TikTok.mrs
+  disney:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/disney.mrs
+  github:
+    type: http
+    behavior: classical
+    interval: 3600
+    format: yaml
+    proxy: DIRECT
+    url: https://next.ffoo.top/crules/f54be9a400e4/github.yaml
+  PrivateIP:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/PrivateIP.mrs
+  TelegramIP:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/TelegramIP.mrs
+  ProxyIP:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/ProxyIP.mrs
+  ChinaIP:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    interval: 86400
+    url: https://next.ffoo.top/crules/f54be9a400e4/ChinaIP.mrs
+rules:
+- DOMAIN,vpn.mrczijun.top,DIRECT
+- DOMAIN-SUFFIX,pages.dev,DIRECT
+- DOMAIN-SUFFIX,workers.dev,DIRECT
+- RULE-SET,Tracking,REJECT
+- RULE-SET,AWAvenueAds,REJECT
+- RULE-SET,Advertising,REJECT
+- GEOSITE,category-ads-all,REJECT
+- DOMAIN-SUFFIX,alidns.com,直接连接
+- DOMAIN-SUFFIX,doh.pub,直接连接
+- DOMAIN,dns.google,一键连接
+- DOMAIN,cloudflare-dns.com,一键连接
+- RULE-SET,Private,直接连接
+- RULE-SET,Direct,直接连接
+- RULE-SET,Download,直接连接
+- RULE-SET,AppleCN,直接连接
+- RULE-SET,Microsoft,直接连接
+- RULE-SET,China,直接连接
+- GEOSITE,CN,直接连接
+- RULE-SET,AI,一键连接
+- RULE-SET,Telegram,一键连接
+- RULE-SET,Twitter,一键连接
+- RULE-SET,SocialMedia,一键连接
+- RULE-SET,Netflix,一键连接
+- RULE-SET,YouTube,一键连接
+- RULE-SET,Spotify,一键连接
+- RULE-SET,TikTok,一键连接
+- RULE-SET,disney,一键连接
+- RULE-SET,Google,一键连接
+- RULE-SET,github,一键连接
+- RULE-SET,Proxy,一键连接
+- RULE-SET,PrivateIP,直接连接,no-resolve
+- RULE-SET,TelegramIP,一键连接,no-resolve
+- RULE-SET,ProxyIP,一键连接,no-resolve
+- RULE-SET,ChinaIP,直接连接,no-resolve
+- GEOIP,CN,直接连接,no-resolve
+- MATCH,一键连接
